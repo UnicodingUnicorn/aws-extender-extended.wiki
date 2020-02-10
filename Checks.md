@@ -1,0 +1,1 @@
+aws-extender-extended is based on the checks from two plugins: AWS Security Checks and aws-extender. Here are two lists of the checks performed by both.
